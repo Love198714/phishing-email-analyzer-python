@@ -1,0 +1,10 @@
+From: IT Helpdesk <helpdesk@company.com>
+To: employee@company.com
+Subject: Scheduled Maintenance Notice
+
+Hello,
+
+IT maintenance is scheduled for Friday at 8:00 PM. No action is required from you.
+
+Thank you,
+IT Helpdesk

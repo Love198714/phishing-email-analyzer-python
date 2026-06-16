@@ -1,0 +1,15 @@
+From: Security Alert <account-alert@support-security-login.com>
+To: employee@company.com
+Subject: URGENT: Verify Your Account Immediately
+
+Dear Customer,
+
+We detected unusual activity on your account. Your password expired and your account will be suspended unless you verify your account today.
+
+Click here to login immediately:
+http://192.168.1.100/verify-login
+
+Please open the attachment invoice.zip and confirm your identity.
+
+Thank you,
+Security Support Team
